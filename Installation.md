@@ -10,6 +10,19 @@ It is recommended that list OS is used as it already has most tools installed.
  ./installer.sh --install
 ```
 
+### Hardware
+#### Wireless Adapters
+* we recommended to use [Alfa AWUS036H](http://www.amazon.com/gp/product/B003YI4HRM/?tag=won00-20) 
+
+Your USB WIFI adapter must have support AP/monitor mode. how to check this ? 
+execute this command on terminal:
+``` sh
+ iw list
+```
+If there is 'AP' in the list of "Supported interface modes" your device will support.
+ The adapter needs to have drivers for GNU/Linux.
+* another website list devices supported [here](http://elinux.org/RPi_USB_Wi-Fi_Adapters)
+* check kernel drive [wireless.wiki](https://wireless.wiki.kernel.org/en/users/drivers)
 
 
 ### To install Another linux distro
@@ -63,5 +76,4 @@ $ sudo yum install dhcp
 ```sh
 $ sudo pacman -S dhcp
 ```
-
 
