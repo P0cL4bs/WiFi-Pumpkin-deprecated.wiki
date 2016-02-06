@@ -1,5 +1,5 @@
 ### Installation wiki
-It is recommended that list OS is used as it already has most tools installed.
+It is recommended that list OS is used as it already has most tools installed. also we recommend to use VM(Virtual Machine)
 
 * Kali 2.0/WifiSlax 4.11.1/Parrot 2.0.5
 
@@ -76,4 +76,3 @@ $ sudo yum install dhcp
 ```sh
 $ sudo pacman -S dhcp
 ```
-
