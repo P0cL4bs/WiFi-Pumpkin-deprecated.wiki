@@ -9,7 +9,8 @@ It is recommended that list OS is used as it already has most tools installed. a
  chmod +x installer.sh
  ./installer.sh --install
 ```
-#####OBS:kali linux run with sudo command to load the default theme gtk [like this](https://github.com/P0cL4bs/WiFi-Pumpkin#screenshots):
+#####OBS:
+kali linux run with sudo command to load the default theme gtk [like this](https://github.com/P0cL4bs/WiFi-Pumpkin#screenshots):
 ```sh
 sudo ./wifi-pumpkin.py
 ```
