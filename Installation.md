@@ -47,36 +47,3 @@ Install the dependencies:
 ```sh
 pip install -r requirements.txt
 ```
-
-### How To install DHCP
----
-#### install DHCP in  Debian-based
-
-##### Ubuntu
-
-```sh
-$ sudo apt-get install isc-dhcp-server
-```
-
-##### Kali 2.0
-----script.sh----
-```sh
-check_arch=$(uname -m)
-if [ "$check_arch" = "i686" ]; then
-    wget http://http.kali.org/kali/pool/main/i/isc-dhcp/isc-dhcp-server_4.3.1-6_i386.deb
-    dpkg -i isc-dhcp-server_4.3.1-6_i386.deb
-elif [ "$check_arch" = "x86_64" ]; then
-    wget http://http.kali.org/kali/pool/main/i/isc-dhcp/isc-dhcp-server_4.3.1-6_amd64.deb
-    dpkg -i isc-dhcp-server_4.3.1-6_amd64.deb
-fi
-```
-
-##### Fedora
-
-```sh
-$ sudo yum install dhcp
-```
-##### Blackarch or Arch Assault and Arch Linux
-```sh
-$ sudo pacman -S dhcp
-```
