@@ -3,7 +3,7 @@
 
 have a look at the [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Installation)
 
-> I have this information an "connection with wlan0 has been detected : devise or resource busy"
+> I have this message warning "an connection with wlan0 has been detected : devise or resource busy"
 
 you will have to disconnect from the internet on the wireless card you are trying to use the tool. 
 
