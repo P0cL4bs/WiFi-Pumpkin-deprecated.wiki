@@ -37,7 +37,7 @@ however would most likely also work in debian based systems.
 #### dependencies softwares
 - hostapd
 - isc-dhcp-server
-- php5-cli 
+- php5-cli (optional)
 - Linux require soft: 
      * rfkill , iptables , nmcli
 
