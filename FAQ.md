@@ -22,3 +22,7 @@ Try installing the package via pip, Google is your friend!
 > It Windows supported?
 
 No, It will never be
+
+### Donate
+##### Via pledgie:
+<a href='https://pledgie.com/campaigns/32244'><img alt='Click here to lend your support to: WiFi-Pumpkin - Framework for Rogue Wi-Fi Access Point Attack and make a donation at pledgie.com !' src='https://pledgie.com/campaigns/32244.png?skin_name=chrome' border='0' ></a>
