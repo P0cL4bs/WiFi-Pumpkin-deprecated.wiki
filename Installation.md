@@ -1,5 +1,5 @@
 ### Installation wiki
-you will have to have an Ethernet as well as one Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.It is recommended that list OS is used as it already has most tools installed. also we recommend to use VM(Virtual Machine)
+you will have to have an Ethernet as well as one Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.It is recommended that list OS is used as it already has most tools installed. also we recommend to use VM(Virtual Machine).
 
 * Kali 2.0/WifiSlax 4.11.1/Parrot 2.0.5
 
@@ -9,13 +9,17 @@ you will have to have an Ethernet as well as one Wifi adapter (capable of packet
  chmod +x installer.sh
  ./installer.sh --install
 ```
+##### 2 wifi wireless adapter
+> I wanna use 2 wireless adapter because cable(ethernet) network is not usefull how can i do this?
 
-#####OBS:
-- kali linux run with sudo command to load the default theme gtk [like this](https://github.com/P0cL4bs/WiFi-Pumpkin#screenshots):
-```sh
-sudo ./wifi-pumpkin.py
-```
+since the version 0.7.5 has been added support to use AP mode with wireless connection for this is necessary have to have one Wifi adapter and OS on real Machine. just this SO listed below has been tested this feature.
+* Kali Linux (Apparently not work, need some tests) :(
+* support kubuntu 15.10
+* support wifislax - 4.11.1
+* support parrot - 2.0.5/3.0.1
+
 ### Hardware
+Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.
 #### Wireless Adapters
 * we recommended to use [Alfa AWUS036NH](http://www.amazon.com/Alfa-AWUS036NH-Wireless-Long-Range-Screw-On/dp/B003YIFHJY) 
 
