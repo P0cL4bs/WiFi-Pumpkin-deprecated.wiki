@@ -3,6 +3,14 @@
 
 have a look at the [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Installation)
 
+> I wanna use 2 wireless adapter because cable(ethernet) network is not usefull how can i do this?
+
+since the version 0.7.5 has been added support to use AP mode with wireless connection for this is necessary have to have one Wifi adapter and OS on real Machine. just this SO listed below has been tested this feature.
+* Kali Linux (Apparently not work, need some tests) :(
+* support kubuntu 15.10
+* support wifislax - 4.11.1
+* support parrot - 2.0.5/3.0.1
+
 > I have this message warning "an connection with wlan0 has been detected : devise or resource busy"
 
 you will have to disconnect from the internet on the wireless card you are trying to use the tool with Ethernet connection. 
