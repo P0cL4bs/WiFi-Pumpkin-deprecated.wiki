@@ -5,7 +5,7 @@ have a look at the [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/I
 
 > I have this message warning "an connection with wlan0 has been detected : devise or resource busy"
 
-you will have to disconnect from the internet on the wireless card you are trying to use the tool. 
+you will have to disconnect from the internet on the wireless card you are trying to use the tool with Ethernet connection. 
 
 > I have this message warning [Error Network Card](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/14)
 
