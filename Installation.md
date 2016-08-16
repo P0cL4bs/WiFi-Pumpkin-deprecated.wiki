@@ -10,7 +10,7 @@ you will have to have an Ethernet as well as one Wifi adapter (capable of packet
  ./installer.sh --install
 ```
 ##### 2 wifi wireless adapter
-> I wanna use 2 wireless adapter because cable(ethernet) network is not usefull how can i do this?
+> I wanna use 2 wireless(1 for connected internet/2 for WiFi-Pumpkin AP) adapter because cable(ethernet) network is not usefull how can i do this?
 
 since the version 0.7.5 has been added support to use AP mode with wireless connection for this is necessary have to have one Wifi adapter and OS on real Machine. just this SO listed below has been tested this feature.
 * Kali Linux (Apparently not work, need some tests) :(
@@ -22,6 +22,7 @@ since the version 0.7.5 has been added support to use AP mode with wireless conn
 Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.
 #### Wireless Adapters
 * we recommended to use [Alfa AWUS036NH](http://www.amazon.com/Alfa-AWUS036NH-Wireless-Long-Range-Screw-On/dp/B003YIFHJY) 
+* TP-Link TL-WN722N (chipset Atheros AR9271 )
 
 Your USB WIFI adapter must have support AP/monitor mode. how to check this ? 
 execute this command on terminal:
