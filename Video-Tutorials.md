@@ -1,6 +1,12 @@
 ### Video Tutorials:
+
+#### Rogue AP + Java Update Fake
+[![Everything Is AWESOME](http://img.youtube.com/vi/tXCb25G7bs8/0.jpg)](https://www.youtube.com/watch?v=tXCb25G7bs8 "Java Update Fake")
+
 #### Rogue AP + Java Update Fake
 [![Everything Is AWESOME](http://img.youtube.com/vi/SDBVgqYw0OE/0.jpg)](https://www.youtube.com/watch?v=SDBVgqYw0OE "Java Update Fake")
+
+
 
 #### WiFi-Pumpkin Bypass HSTS 
 [![Everything Is AWESOME](http://img.youtube.com/vi/r8SZ9chFIFc/0.jpg)](https://www.youtube.com/watch?v=r8SZ9chFIFc "Bypass HSTS")
