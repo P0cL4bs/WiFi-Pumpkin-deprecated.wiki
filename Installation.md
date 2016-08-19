@@ -21,7 +21,6 @@ since the version 0.7.5 has been added support to use AP mode with wireless conn
 ### Hardware
 Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.
 #### Wireless Adapters
-* TP-Link TL-WN722N (chipset Atheros AR9271 )
 
 Your USB WIFI adapter must have support AP/monitor mode. how to check this ? 
 execute this command on terminal:
