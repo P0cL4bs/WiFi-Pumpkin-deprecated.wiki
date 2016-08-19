@@ -21,7 +21,6 @@ since the version 0.7.5 has been added support to use AP mode with wireless conn
 ### Hardware
 Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.
 #### Wireless Adapters
-* we recommended to use [Alfa AWUS036NH](http://www.amazon.com/Alfa-AWUS036NH-Wireless-Long-Range-Screw-On/dp/B003YIFHJY) 
 * TP-Link TL-WN722N (chipset Atheros AR9271 )
 
 Your USB WIFI adapter must have support AP/monitor mode. how to check this ? 
@@ -30,6 +29,19 @@ execute this command on terminal:
  iw list
 ```
 If there is 'AP' in the list of "Supported interface modes" your device will support.
+
+#### Another method:
+* Find your kernel driver module in use by issuing the below command:
+``` sh
+ lspci -k | grep -A 3 -i network
+```
+(example module: ath9k)
+next, use the below command to find out your wifi capabilities (replace ath9k by your kernel driver):
+``` sh
+modinfo ath9k | grep depend
+```
+If the above output includes “mac80211” then it means your wifi card will support the AP mode.
+
  The adapter needs to have drivers for GNU/Linux.
 * another website list devices supported [here](http://elinux.org/RPi_USB_Wi-Fi_Adapters)
 * check kernel drive [wireless.wiki](https://wireless.wiki.kernel.org/en/users/drivers)
