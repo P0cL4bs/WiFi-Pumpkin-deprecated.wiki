@@ -14,9 +14,8 @@ you will have to have an Ethernet as well as one Wifi adapter (capable of packet
 
 since the version 0.7.5 has been added support to use AP mode with wireless connection for this is necessary have to have one Wifi adapter and OS on real Machine. just this SO listed below has been tested this feature.
 * Kali Linux (Apparently not work, need some tests) :(
-* support kubuntu 15.10
-* support wifislax - 4.11.1
-* support parrot - 2.0.5/3.0.1
+* support kubuntu 15.10 (tested)
+* support wifislax - 4.11.1 (coming soon)
 
 ### Hardware
 Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.
