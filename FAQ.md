@@ -32,5 +32,5 @@ Try installing the package via pip, Google is your friend!
 No, It will never be
 
 ### Donate
-##### Via pledgie:
-<a href='https://pledgie.com/campaigns/32244'><img alt='Click here to lend your support to: WiFi-Pumpkin - Framework for Rogue Wi-Fi Access Point Attack and make a donation at pledgie.com !' src='https://pledgie.com/campaigns/32244.png?skin_name=chrome' border='0' ></a>
+##### paypal:
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=PUPJEGHLJPFQL)
