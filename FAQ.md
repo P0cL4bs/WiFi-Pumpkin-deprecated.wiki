@@ -9,7 +9,7 @@ since the version 0.7.5 has been added support to use AP mode with wireless conn
 * Kali Linux (Apparently not work, need some tests) :(
 * support kubuntu 15.10
 * support wifislax - 4.11.1
-* support parrot - 2.0.5/3.0.1
+* support parrot - 2.0.5/3.0.1 (will be tested coming soon)
 
 > I have this message warning "an connection with wlan0 has been detected : devise or resource busy"
 
