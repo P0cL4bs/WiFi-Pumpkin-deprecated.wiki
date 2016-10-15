@@ -1,12 +1,11 @@
 ### FAQ
 > when i start the AP,there is no "PumpAP" that showed up on Wifi available
 
-1 - or your card adapter not support AP mode.
-
-2 - or you try to run with two card adapter (usually this happens using Kali Linux)
-
-3 - if your problem does not fit in none of the options option above, create an issue so i can analyze
-
+``` 
+1- or your card adapter not support AP mode.
+2- or you try to run with two card adapter (usually this happens using Kali Linux)
+3- if your problem does not fit in none of the options option above, create an issue so i can analyze
+```
 > I can't install it
 
 have a look at the [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Installation)
@@ -38,7 +37,3 @@ Try installing the package via pip, Google is your friend!
 > It Windows supported?
 
 No, It will never be
-
-### Donate
-##### paypal:
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=PUPJEGHLJPFQL)
