@@ -4,7 +4,7 @@
 ``` 
 1- or your card adapter not support AP mode.
 2- or you try to run with two card adapter (usually this happens using Kali Linux)
-3- if your problem does not fit in none of the options option above, create an issue so i can analyze
+3- if your problem does not fit in none of the options above, create an issue so i can analyze
 ```
 > I can't install it
 
