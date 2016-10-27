@@ -16,6 +16,7 @@ since the version 0.7.5 has been added support to use AP mode with wireless conn
 * Kali Linux (Apparently not work, need some tests) :(
 * support kubuntu 15.10 (tested)
 * support wifislax - 4.11.1 (coming soon)
+* support Ubuntu 16.04 (tested but need setting [here](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/89#issuecomment-254022958))
 
 ### Hardware
 Wifi adapter (support AP/monitor mode) available for WiFi-Pumpkin to work.
