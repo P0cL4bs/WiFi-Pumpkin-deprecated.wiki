@@ -1,7 +1,12 @@
 ### Installation wiki
 you will have to have an Ethernet as well as one Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.It is recommended that list OS is used as it already has most tools installed. also we recommend to use VM(Virtual Machine).
 
-* Kali 2.0/WifiSlax 4.11.1/Parrot 2.0.5
+| OS | Version | 
+|:-----------|:------------|
+Kali Linux | 2.0
+Kali Linux | Rolling Edition 
+WifiSlax | 4.11.1/4.12
+Parrot OS | 2.0.5/3.0
 
 ```sh
  git clone https://github.com/P0cL4bs/WiFi-Pumpkin.git
@@ -52,7 +57,7 @@ however would most likely also work in debian based systems.
 
 #### dependencies softwares
 - hostapd
-- isc-dhcp-server
+- isc-dhcp-server (optional)
 - php5-cli (optional)
 - Linux require soft: 
      * rfkill , iptables , nmcli
