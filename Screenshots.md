@@ -1,3 +1,6 @@
+- **Kali Linux, Rolling Edition Released – 2016.1  | WiFi-Pumpkin 0.8.3**
+![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot8.png)
+
 - **WiFiSlax 4.12-final | WiFi-Pumpkin 0.8.3**
 ![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot7.png)
 
