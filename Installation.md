@@ -7,6 +7,7 @@ Kali Linux | 2.0
 Kali Linux | Rolling Edition 
 WifiSlax | 4.11.1/4.12
 Parrot OS | 2.0.5/3.0
+Ubuntu  | 15.10/16.04
 
 ```sh
  git clone https://github.com/P0cL4bs/WiFi-Pumpkin.git
