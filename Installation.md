@@ -1,5 +1,5 @@
 ### Installation wiki
-you will have to have an Ethernet as well as one Wifi adapter (capable of packet injection) available for WiFi-Pumpkin to work.It is recommended that list OS is used as it already has most tools installed. also we recommend to use VM(Virtual Machine).
+you will have to have an Ethernet as well as one Wifi adapter (support AP mode) available for WiFi-Pumpkin to work.It is recommended that list OS is used as it already has most dependencies installed. also we recommend to use VM(Virtual Machine).
 
 | OS | Version | 
 |:-----------|:------------|
