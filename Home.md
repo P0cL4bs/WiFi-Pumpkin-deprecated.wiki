@@ -1,4 +1,4 @@
-![logo](https://dl.dropboxusercontent.com/u/97321327/evil/logo.png)
+![logo](https://raw.githubusercontent.com/P0cL4bs/WiFi-Pumpkin/master/icons/logo.png)
 ---
 WiFi-Pumpkin is a security tool that provides the Rogue access point to Man-In-The-Middle and network attacks.
 
