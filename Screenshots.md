@@ -1,21 +1,21 @@
 - **Kali Linux, Rolling Edition Released – 2016.1  | WiFi-Pumpkin 0.8.3**
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot8.png)
+![](http://i.imgur.com/2vuNRAj.jpg)
 
 - **WiFiSlax 4.12-final | WiFi-Pumpkin 0.8.3**
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot7.png)
+![](http://i.imgur.com/7d8E4cA.png)
 
 - **Parrot 3.0 | WiFi-Pumpkin 0.8.3**
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot5.png)
+![](http://i.imgur.com/cGLuQJd.png)
 
 - **Kali Linux 2.0 | WiFi-Pumpkin 0.8.3**
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot6.png)
+![](http://i.imgur.com/HadhuzH.png)
 
 - **Kali linux 2.0 | WiFi-Pumpkin 0.8.1**
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot4.png)
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot3.png)
+![](http://i.imgur.com/71ithLK.jpg)
+![](http://i.imgur.com/ThIAdSS.png)
 
 - **kubuntu 15.10 | WiFi-Pumpkin 0.8.1**
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot1.png)
+![](http://i.imgur.com/KrQqhEe.png)
 
 - **Parrot OS | WiFi-Pumpkin 0.8.1**
-![](https://dl.dropboxusercontent.com/u/97321327/evil/WiFi-Pumpkin/screenshot2.png)
+![](http://i.imgur.com/2wuamuT.png)
