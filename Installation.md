@@ -15,6 +15,12 @@ Ubuntu  | 15.10/16.04
  chmod +x installer.sh
  ./installer.sh --install
 ```
+or [download](https://github.com/P0cL4bs/WiFi-Pumpkin/releases) .deb file to install
+``` sh
+sudo dpkg -i wifi-pumpkin-0.8.3-amd64.deb #for arch 64.
+
+```
+
 ##### 2 wifi wireless adapter
 > I wanna use 2 wireless(1 for connected internet/2 for WiFi-Pumpkin AP) adapter because cable(ethernet) network is not usefull how can i do this?
 
