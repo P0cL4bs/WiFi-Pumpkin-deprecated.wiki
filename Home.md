@@ -6,7 +6,7 @@ Welcome to the WiFi-Pumpkin wiki!
 
 * [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Installation)
 * [Screenshots](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Screenshots)
-* [Make a plugins](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Plugins)
+* [writing a plugins](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Plugins)
 * [Bug Report](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Bug-reporting)
 * [Tutorials](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Video-Tutorials)
 * [FAQ](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/FAQ)
