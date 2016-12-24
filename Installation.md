@@ -17,8 +17,7 @@ Ubuntu  | 15.10/16.04
 ```
 or [download](https://github.com/P0cL4bs/WiFi-Pumpkin/releases) .deb file to install
 ``` sh
-sudo dpkg -i wifi-pumpkin-0.8.3-amd64.deb #for arch 64.
-
+sudo dpkg -i wifi-pumpkin-0.8.4-all.deb 
 ```
 
 ##### 2 wifi wireless adapter
