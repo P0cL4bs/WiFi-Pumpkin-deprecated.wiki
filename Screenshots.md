@@ -1,3 +1,8 @@
+- **Kali Linux, Rolling Edition Released – 2016.1  | WiFi-Pumpkin 0.8.4**
+![](http://i.imgur.com/b4wGexu.jpg)
+![](http://i.imgur.com/tQdWOrW.jpg)
+![](http://i.imgur.com/IqNtLVU.jpg)
+
 - **Kali Linux, Rolling Edition Released – 2016.1  | WiFi-Pumpkin 0.8.3**
 ![](http://i.imgur.com/2vuNRAj.jpg)
 
