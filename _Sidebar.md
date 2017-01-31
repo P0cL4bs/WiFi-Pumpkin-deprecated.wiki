@@ -6,3 +6,4 @@
 - [Reporting Bugs](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Bug-reporting)
 - [Screenshots](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Screenshots)
 - [Tutorials](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Video-Tutorials)
+- [FAQ](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/FAQ)
