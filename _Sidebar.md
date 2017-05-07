@@ -2,7 +2,8 @@
 ===
 - [home](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki)
 - [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Installation)
-- [Writing Plugins](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Plugins)
+- [PumpkinProxy Plugins](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Plugins)
+- [TCP-proxy plugin](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/TCP-PProxy)
 - [Reporting Bugs](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Bug-reporting)
 - [Screenshots](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Screenshots)
 - [Tutorials](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Video-Tutorials)
