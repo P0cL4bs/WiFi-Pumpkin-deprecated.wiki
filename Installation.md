@@ -24,10 +24,11 @@ sudo dpkg -i wifi-pumpkin-0.8.4-all.deb
 > I wanna use 2 wireless(1 for connected internet/2 for WiFi-Pumpkin AP) adapter because cable(ethernet) network is not usefull how can i do this?
 
 since the version 0.7.5 has been added support to use AP mode with wireless connection for this is necessary have to have one Wifi adapter and OS on real Machine. just this SO listed below has been tested this feature.
-* Kali Linux (Apparently not work, need some tests) :(
-* support kubuntu 15.10 (tested)
-* support wifislax - 4.11.1 (coming soon)
-* support Ubuntu 16.04 (tested but need setting [here](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/89#issuecomment-254022958))
+* support Kali Linux (work in version 0.8.5 ) 
+* support Kubuntu 15.10 (tested)
+* support Parrot - 2.0.5/3.0.1 (tested)
+* support Wifislax - 4.11.1 (coming soon)
+* support Ubuntu 16.04/16.10 (tested)
 
 ### Hardware
 Wifi adapter (support AP/monitor mode) available for WiFi-Pumpkin to work.
