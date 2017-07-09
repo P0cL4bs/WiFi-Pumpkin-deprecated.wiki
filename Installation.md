@@ -13,7 +13,7 @@ Ubuntu  | 15.10/16.04
  git clone https://github.com/P0cL4bs/WiFi-Pumpkin.git
  cd WiFi-Pumpkin
  chmod +x installer.sh
- ./installer.sh --install
+ sudo ./installer.sh --install
 ```
 or [download](https://github.com/P0cL4bs/WiFi-Pumpkin/releases) .deb file to install
 ``` sh
