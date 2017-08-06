@@ -1,5 +1,4 @@
 ### General
-===
 - [home](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki)
 - [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Installation)
 - [PumpkinProxy Plugins](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Plugins)
