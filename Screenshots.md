@@ -1,5 +1,5 @@
 - **KDE NEON | WiFi-Pumpkin 0.8.5**
-![](https://imgur.com/JGsaAAC)
+![](http://i.imgur.com/JGsaAAC.png)
 
 - **Kali Linux, Rolling Edition Released – 2016.1  | WiFi-Pumpkin 0.8.4**
 ![](http://i.imgur.com/b4wGexu.jpg)
