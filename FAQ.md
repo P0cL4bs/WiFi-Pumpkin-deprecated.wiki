@@ -6,6 +6,12 @@
 2- or you try to run with two card adapter (usually this happens using Kali Linux)
 3- if your problem does not fit in none of the options above, create an issue so i can analyze
 ```
+> GUI Nothing Display (badDrawable error)
+
+look this solution [issue 53](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/53)
+
+
+
 > when I start the AP I got this error message: 
 Output:
 Configuration file: /usr/share/WiFi-Pumpkin/settings/hostapd.conf
