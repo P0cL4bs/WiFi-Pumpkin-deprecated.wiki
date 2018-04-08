@@ -1,5 +1,6 @@
-For Gentoo or (Gentoo Alike Distro , Funtoo, Sabayon Red-core-Linux)
-Pentoo Linux is based on Gentoo Specifically  for Pen-testing.
+## For Gentoo or (Gentoo Alike Distro , Funtoo, Sabayon Red-core-Linux)
+### Pentoo Linux is based on Gentoo Specifically  for Pen-testing.
+
 With  Layman -L && Layman -a pentoo
 
 
