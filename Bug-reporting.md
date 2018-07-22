@@ -20,3 +20,9 @@ If there is no existing report, submit a report following these steps:
 4 - if possible add a picture “a picture is worth a thousand words”.
 
 If you want to be really good at reporting bugs, you can also read these guidelines for [link](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) issue.
+
+5 - Somebody thinks you are bothering people with your stupid questions, because you are too lazy to search on your own. This Person sent this link to YOU to point out that fact.
+
+I hope you use your best friend Google next time ;-)
+
+6 - If you do not know what you're doing, I did not create the issue.
