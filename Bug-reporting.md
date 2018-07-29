@@ -1,6 +1,9 @@
+
+## Any incomplete report will be closed.
+
 ### guidelines
 Before opening a new **issue**, please make sure that what you are about to report has not been reported already.
- 
+
 Your first step should be to search the existing set of open tickets for a similar report. If you find that someone else has already reported your problem, then you can upvote that report to increase its visibility.
 
 If there is no existing report, submit a report following these steps:
