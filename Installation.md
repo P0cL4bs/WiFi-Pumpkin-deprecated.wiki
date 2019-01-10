@@ -1,5 +1,5 @@
-### Installation wiki
-you will have to have an Ethernet as well as one Wifi adapter (support AP mode) available for WiFi-Pumpkin to work.It is recommended that list OS is used as it already has most dependencies installed. also we recommend to use VM(Virtual Machine).
+### Requirements
+You will need to have an Ethernet connection as well as a Wi-Fi adapter that supports Access-Point (Master) mode. The following list of OSes represents recommended environments to run WiFi-Pumpkin, as most of required dependencies are pre-installed. VMs are also recommended.
 
 | OS | Version | 
 |:-----------|:------------|
@@ -10,39 +10,38 @@ Parrot OS | 2.0.5/3.0
 Ubuntu  | 15.10/16.04
 Pentoo | Rolling Edition 
 
+### Installation procedure
+
 ```sh
  git clone https://github.com/P0cL4bs/WiFi-Pumpkin.git
  cd WiFi-Pumpkin
  chmod +x installer.sh
  sudo ./installer.sh --install
 ```
-or [download](https://github.com/P0cL4bs/WiFi-Pumpkin/releases) .deb file to install
+or grab a Debian `*.deb` package from GitHub [Releases](https://github.com/P0cL4bs/WiFi-Pumpkin/releases)
 ``` sh
 sudo dpkg -i wifi-pumpkin-0.8.4-all.deb 
 ```
 
-##### 2 wifi wireless adapter
-> I wanna use 2 wireless(1 for connected internet/2 for WiFi-Pumpkin AP) adapter because cable(ethernet) network is not usefull how can i do this?
+##### About the issue with 2 WiFi-adapter for different purposes
+> I want to use two wireless adapters, one for WiFi-Pumpkin and other to get an Internet connection. Ethernet isn't an available option.
 
-since the version 0.7.5 has been added support to use AP mode with wireless connection for this is necessary have to have one Wifi adapter and OS on real Machine. just this SO listed below has been tested this feature.
-* support Kali Linux (work in version 0.8.5 ) 
-* support Kubuntu 15.10 (tested)
-* support Parrot - 2.0.5/3.0.1 (tested)
-* support Wifislax - 4.11.1 (coming soon)
-* support Ubuntu 16.04/16.10 (tested)
+Version 0.7.5 has added support for this feature. The following OSes are tested to work:
 
-### Hardware
-Wifi adapter (support AP/monitor mode) available for WiFi-Pumpkin to work.
-#### Wireless Adapters
+* Kali Linux (version 0.8.5) 
+* Kubuntu 15.10 (tested)
+* Parrot - 2.0.5/3.0.1 (tested)
+* Wifislax - 4.11.1 (coming soon)
+* Ubuntu 16.04/16.10 (tested)
 
-Your USB WIFI adapter must have support AP/monitor mode. how to check this ? 
-execute this command on terminal:
+### About wireless adapters
+Your wireless adapter and your kernel driver must support AP mode. In order to check this, execute this shell command:
 ``` sh
  iw list
 ```
-If there is 'AP' in the list of "Supported interface modes" your device will support.
+If there is 'AP' in the list of "Supported interface modes", your card has support for the desired mode.
 
-#### Another method:
+##### Another method:
 * Find your kernel driver module in use by issuing the below command:
 ``` sh
  lspci -k | grep -A 3 -i network
