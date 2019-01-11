@@ -7,6 +7,7 @@
 3- if your problem does not fit in none of the options above, create an issue so i can analyze
 ```
 > when I start the AP I got this error message: 
+```
 Output:
 Configuration file: /usr/share/WiFi-Pumpkin/settings/hostapd.conf
 nl80211: Could not configure driver mode
@@ -15,6 +16,7 @@ nl80211: driver initialization failed.
 wlan0: interface state UNINITIALIZED->DISABED
 wlan0: AP-DISABLED
 hostapd_free_hapd_data: Interface wlan0 wasn't started
+```
 
 this problem come from the USB adapter is not excluded from network-manager correctly. since the version 0.8.5 I added the option on startup for exclude USB card apdater and I think that solved the problem. if you want use the old version look this [solution](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/89#issuecomment-254022958) 
 
@@ -39,7 +41,7 @@ you will have to disconnect from the internet on the wireless card you are tryin
 
 You system not have support run Wifi-Pumpkin with Wireless connection
 
-> hi , is it work on X Wireless Adapters ?
+> Does it work with my wireless adapter?
 
 I don't know, check this [page](https://wireless.wiki.kernel.org/welcome)
 
@@ -51,6 +53,10 @@ Try installing the package via pip, Google is your friend!
 
 look this solution [issue #53](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/53)
 
-> It Windows supported?
+> Is Windows supported?
 
-No, It will never be
+No and never.
+
+> Could not find module named "mitmproxy.models"
+
+See [#440](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/440).
