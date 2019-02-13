@@ -62,4 +62,5 @@ No and never.
 See [#440](https://github.com/P0cL4bs/WiFi-Pumpkin/issues/440).
 
 > ImportError: No module named scapy_http
+
 Try "pip install scapy_http"
