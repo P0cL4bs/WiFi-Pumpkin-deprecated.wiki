@@ -4,6 +4,7 @@
 - [Installation](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Installation)
 - [PumpkinProxy Plugins](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Plugins)
 - [TCP-proxy Plugins](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/TCP-PProxy)
+- [Captive-Portal plugins](https://github.com/mh4x0f/captiveportals)
 - [Reporting bugs](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Bug-reporting)
 - [Screenshots](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Screenshots)
 - [Tutorials](https://github.com/P0cL4bs/WiFi-Pumpkin/wiki/Video-Tutorials)
