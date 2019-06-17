@@ -15,6 +15,7 @@ Pentoo | Rolling Edition
 ```sh
  git clone https://github.com/P0cL4bs/WiFi-Pumpkin.git
  cd WiFi-Pumpkin
+ sudo pip2 install -r requirements.txt
  chmod +x installer.sh
  sudo ./installer.sh --install
 ```
